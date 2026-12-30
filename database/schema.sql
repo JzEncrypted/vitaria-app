@@ -1,0 +1,3 @@
+-- Legacy schema reference (kept for historical installations only).
+-- The active application uses SQLite in vitaria.sqlite and versioned scripts in
+-- database/migrations/. Do not run this PostgreSQL DDL for the SQLite app.
